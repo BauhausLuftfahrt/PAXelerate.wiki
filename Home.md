@@ -1,9 +1,9 @@
 # The PAXelerate Wiki
 
-* The [Installation Guide](documentation/wiki/installation.md) is intended to enable a quick and easy setup 
-* The [Overview](documentation/wiki/overview.md) provides a summary of the functional range
+* The Installation Guide is intended to enable a quick and easy setup 
+* The Overview provides a summary of the functional range
 * The Tutorial gives quick introduction for new users
-* The [Developers Guide](documentation/wiki/developer.md) summarises useful tips to get started with the development
+* The Developers Guide summarises useful tips to get started with the development
 
 ### Quick Guide ###
 
